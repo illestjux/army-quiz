@@ -453,7 +453,7 @@ input[type="text"]:focus {
         font-size: 20px;
     }
     #answer-options {
-        grid-template-columns: repeat(1fr);
+        grid-template-columns: 1fr;
         gap: var(--spacing-sm);
         margin-bottom: var(--spacing-md);
     }
